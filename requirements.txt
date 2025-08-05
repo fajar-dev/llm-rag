@@ -1,0 +1,9 @@
+langchain-google-genai~=2.1.8
+langchain-postgres
+langchain_community~=0.3.27
+pypdf
+dotenv~=0.9.9
+python-dotenv~=1.1.1
+langchain~=0.3.27
+langchain-text-splitters~=0.3.9
+langchain-core~=0.3.72
